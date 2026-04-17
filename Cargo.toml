@@ -2,6 +2,9 @@
 name = "azalea-closet"
 version = "0.1.0"
 edition = "2024"
+description = "An extensive Azalea plugin to help your bot gain an advantage in PvP"
+license = "Apache-2.0"
+repository = "https://github.com/hiwumo/azalea_closet"
 
 [dependencies]
 azalea = { git = "https://github.com/azalea-rs/azalea", branch = "main" }
