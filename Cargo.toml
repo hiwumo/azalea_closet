@@ -1,0 +1,17 @@
+[package]
+name = "azalea-closet"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+azalea = { git = "https://github.com/azalea-rs/azalea", branch = "main" }
+thiserror = "2"
+tracing = "0.1"
+fastrand = "2.4"
+parking_lot = "0.12"
+
+tokio = { version = "1", features = ["net", "sync", "time", "rt", "io-util", "macros"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
