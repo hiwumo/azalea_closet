@@ -29,8 +29,10 @@ Features:
 To start using the plugin, add it to your dependencies in `Cargo.toml`:
 ```
 azalea = { git = "https://github.com/azalea-rs/azalea", branch = "main" }
-azalea_closet = { git = "todoooo", branch = "main" }
+azalea_closet = { git = "https://github.com/hiwumo/azalea_closet", branch = "main" }
 ```
+
+Ensure the `azalea` version matches.
 
 Add the plugin to your `ClientBuilder` or `SwarmBuilder`:
 ```rust
