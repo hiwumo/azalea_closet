@@ -2,6 +2,8 @@
 
 A simple 1.8.9 [Azalea](https://github.com/azalea-rs/azalea) plugin to help your bot gain an advantage in PvP. This provides several different modules to properly implement advantages and limit anticheat flagging - whether legitimate (closeting) or blatant.
 
+View the [documentation](https://hiwumo.github.io/azalea_closet/azalea_closet/) for information on how to implement each module.
+
 Features:
 - [x] Velocity
   - [x] Velocity multipliers
@@ -24,13 +26,14 @@ Features:
 
 ## Usage
 
+> [!IMPORTANT]
+> The crate will be continuously updated for the latest Azalea version only.
+
 To start using the plugin, add it to your dependencies in `Cargo.toml`:
 ```
 azalea = { git = "https://github.com/azalea-rs/azalea", branch = "main" }
 azalea_closet = { git = "https://github.com/hiwumo/azalea_closet", branch = "main" }
-```
-
-Ensure the `azalea` version matches.
+``` 
 
 Add the plugin to your `ClientBuilder` or `SwarmBuilder`:
 ```rust
@@ -40,7 +43,7 @@ ClientBuilder::new()
 
 ## Modules
 
-Each module has detailed documentation in its source. See `cargo doc` for full API docs.
+Each module has detailed documentation in its source. See the [documentation](https://hiwumo.github.io/azalea_closet/azalea_closet/) or run `cargo doc` for full API docs.
 
 ### Velocity
 
