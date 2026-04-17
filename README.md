@@ -1,11 +1,9 @@
 # Closet Plugin
 
-A simple closet cheating [Azalea](https://github.com/azalea-rs/azalea) plugin.
-
-This plugin primarily works with 1.8.9 clients.
+A simple 1.8.9 [Azalea](https://github.com/azalea-rs/azalea) plugin to help your bot gain an advantage in PvP. This provides several different modules to properly implement advantages and limit anticheat flagging - whether legitimate (closeting) or blatant.
 
 Features:
-- [~] Velocity
+- [x] Velocity
   - [x] Velocity multipliers
   - [x] Activation ticks
   - [x] Kite mode
